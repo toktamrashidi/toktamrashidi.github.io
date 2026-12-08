@@ -24,6 +24,15 @@ work, but the _shape_ of each flare (how fast it rises, how fast it fades, and h
 flares in different parts of the source line up) carries information about what the
 molecules themselves are doing. That shape is what I study.
 
+<div class="row justify-content-sm-center">
+    <div class="col-sm-10 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/g14_lightcurve.png" title="Maxwell–Bloch model fit to G14.230-0.509" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Periodic 6.7 GHz methanol flaring in G14.230-0.509. Observed flux density (points) with the Maxwell–Bloch model (line), and the pump profile that drives it below.
+</div>
+
 ## What is superradiance?
 
 Imagine a large crowd clapping. If everyone claps at their own pace, you hear a steady
